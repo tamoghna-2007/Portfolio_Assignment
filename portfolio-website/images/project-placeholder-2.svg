@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Accessible blog layout illustration</title>
+  <desc id="desc">A clean blog layout with article cards and sidebar blocks.</desc>
+  <rect width="800" height="600" rx="32" fill="#eff6ff"/>
+  <rect x="80" y="80" width="640" height="440" rx="28" fill="#ffffff"/>
+  <rect x="120" y="120" width="360" height="26" rx="13" fill="#1d2633"/>
+  <rect x="120" y="170" width="430" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="120" y="205" width="300" height="18" rx="9" fill="#94a3b8"/>
+  <rect x="120" y="260" width="180" height="110" rx="20" fill="#dbeafe"/>
+  <rect x="120" y="390" width="180" height="20" rx="10" fill="#cbd5e1"/>
+  <rect x="330" y="260" width="180" height="110" rx="20" fill="#cffafe"/>
+  <rect x="330" y="390" width="180" height="20" rx="10" fill="#cbd5e1"/>
+  <rect x="540" y="120" width="120" height="320" rx="24" fill="#1f5eff"/>
+  <rect x="560" y="160" width="80" height="16" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="560" y="195" width="80" height="16" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="560" y="230" width="80" height="16" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="560" y="280" width="80" height="44" rx="22" fill="#0f766e"/>
+</svg>

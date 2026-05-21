@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore a few sample projects from this accessible personal portfolio website.">
+  <meta name="keywords" content="projects, portfolio projects, responsive websites, accessible design">
+  <meta name="author" content="Tamoghna Sai Teja">
+  <meta property="og:title" content="Tamoghna Sai Teja | Projects">
+  <meta property="og:description" content="Projects page for an accessible personal portfolio website.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/projects.html">
+  <meta property="og:image" content="images/og-image.svg">
+  <title>Tamoghna Sai Teja | Projects</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home page">Tamoghna Sai Teja</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul id="primary-navigation" class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link active" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section-padding" aria-labelledby="projects-title">
+      <div class="container narrow">
+        <p class="eyebrow">Projects</p>
+        <h1 id="projects-title">A look at my full-stack project work.</h1>
+        <p class="lead">The featured project below highlights backend integration, authentication, database connectivity, and collaborative development practices.</p>
+      </div>
+    </section>
+
+    <section class="section-padding" aria-labelledby="featured-projects-title">
+      <div class="container">
+        <h2 id="featured-projects-title">Featured Project</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <img src="images/project-placeholder-1.svg" alt="Screenshot-style illustration for a responsive landing page project">
+            <div class="project-body">
+              <h3>Student Group Project Management System (Full Stack)</h3>
+              <p>Built a full-stack project management platform with backend integration and efficient project tracking.</p>
+              <p>Implemented REST APIs, authentication, and database connectivity using Spring Boot.</p>
+              <p>Integrated MySQL for secure data storage and retrieval, and used Git and GitHub for version control and collaborative development.</p>
+              <p>Improved project workflow management through a secure and scalable architecture.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/project-placeholder-2.svg" alt="Screenshot-style illustration for an accessible blog layout project">
+            <div class="project-body">
+              <h3>Tools Used</h3>
+              <p>Spring Boot, MySQL, React, Git, and GitHub.</p>
+            </div>
+          </article>
+          <article class="project-card">
+            <img src="images/project-placeholder-3.svg" alt="Screenshot-style illustration for a portfolio website project">
+            <div class="project-body">
+              <h3>Project Focus</h3>
+              <p>Secure authentication, database-driven workflows, and a smooth user experience for group project coordination.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tamoghna Sai Teja. All rights reserved.</p>
+      <a href="contact.html">Let&apos;s connect</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

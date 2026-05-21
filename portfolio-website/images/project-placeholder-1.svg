@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="title desc">
+  <title id="title">Responsive landing page illustration</title>
+  <desc id="desc">A stylized mockup of a landing page on desktop and mobile screens.</desc>
+  <rect width="800" height="600" rx="32" fill="#f8fafc"/>
+  <rect x="90" y="90" width="620" height="420" rx="30" fill="#1f5eff"/>
+  <rect x="140" y="150" width="220" height="26" rx="13" fill="#ffffff" opacity="0.9"/>
+  <rect x="140" y="200" width="300" height="22" rx="11" fill="#dbeafe" opacity="0.9"/>
+  <rect x="140" y="250" width="180" height="48" rx="24" fill="#ffffff"/>
+  <rect x="480" y="160" width="120" height="220" rx="26" fill="#ffffff" opacity="0.95"/>
+  <rect x="505" y="190" width="70" height="14" rx="7" fill="#94a3b8"/>
+  <rect x="505" y="220" width="70" height="14" rx="7" fill="#94a3b8"/>
+  <rect x="505" y="250" width="70" height="14" rx="7" fill="#94a3b8"/>
+  <rect x="505" y="290" width="70" height="40" rx="20" fill="#0f766e"/>
+  <rect x="260" y="440" width="280" height="26" rx="13" fill="#cbd5e1"/>
+</svg>

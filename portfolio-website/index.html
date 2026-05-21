@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean, accessible personal portfolio website for a college internship assignment.">
+  <meta name="keywords" content="personal portfolio, web developer, accessible website, HTML5, CSS3, internship">
+  <meta name="author" content="Tamoghna Sai Teja">
+  <meta property="og:title" content="Tamoghna Sai Teja | Portfolio">
+  <meta property="og:description" content="Accessible multi-page personal portfolio website built with HTML5 and CSS3.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:image" content="images/og-image.svg">
+  <title>Tamoghna Sai Teja | Portfolio Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home page">Tamoghna Sai Teja</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul id="primary-navigation" class="nav-list">
+          <li><a class="nav-link active" href="index.html">Home</a></li>
+          <li><a class="nav-link" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section-padding" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Student Developer Portfolio</p>
+          <h1 id="hero-title">Designing simple, accessible websites with clear purpose.</h1>
+          <p class="lead">I build responsive, beginner-friendly websites with a focus on accessibility, semantic HTML, and polished visual design.</p>
+          <div class="button-group">
+            <a class="button button-primary" href="projects.html">View Projects</a>
+            <a class="button button-secondary" href="contact.html">Contact Me</a>
+          </div>
+        </div>
+        <figure class="hero-card" aria-label="Profile summary card">
+          <img src="images/profile-placeholder.svg" alt="Illustration of a developer workspace with a laptop and notes">
+          <figcaption>
+            <strong>Tamoghna Sai Teja</strong>
+            <span>Front-End Learner</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="section-padding" aria-labelledby="highlights-title">
+      <div class="container">
+        <h2 id="highlights-title">What I Focus On</h2>
+        <div class="card-grid">
+          <article class="info-card">
+            <h3>Accessibility First</h3>
+            <p>Keyboard-friendly navigation, clear headings, and readable contrast help every visitor use the site comfortably.</p>
+          </article>
+          <article class="info-card">
+            <h3>Clean Structure</h3>
+            <p>Semantic HTML5 elements keep the layout organized, maintainable, and easy to understand for beginners.</p>
+          </article>
+          <article class="info-card">
+            <h3>Responsive Design</h3>
+            <p>The layout adapts smoothly to phones, tablets, and desktops without losing clarity or visual balance.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tamoghna Sai Teja. All rights reserved.</p>
+      <a href="contact.html">Let&apos;s connect</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

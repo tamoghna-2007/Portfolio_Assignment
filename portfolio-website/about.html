@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about the skills, background, and goals of this personal portfolio owner.">
+  <meta name="keywords" content="about me, portfolio, student developer, accessibility, responsive design">
+  <meta name="author" content="Tamoghna Sai Teja">
+  <meta property="og:title" content="Tamoghna Sai Teja | About">
+  <meta property="og:description" content="About page for an accessible personal portfolio website.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://example.com/about.html">
+  <meta property="og:image" content="images/og-image.svg">
+  <title>Tamoghna Sai Teja | About</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="Go to home page">Tamoghna Sai Teja</a>
+      <button class="nav-toggle" type="button" aria-controls="primary-navigation" aria-expanded="false">
+        <span class="nav-toggle-lines" aria-hidden="true"></span>
+        <span class="nav-toggle-text">Menu</span>
+      </button>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <ul id="primary-navigation" class="nav-list">
+          <li><a class="nav-link" href="index.html">Home</a></li>
+          <li><a class="nav-link active" href="about.html">About</a></li>
+          <li><a class="nav-link" href="projects.html">Projects</a></li>
+          <li><a class="nav-link" href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="page-hero section-padding" aria-labelledby="about-title">
+      <div class="container narrow">
+        <p class="eyebrow">About Me</p>
+        <h1 id="about-title">A brief introduction to my background and approach.</h1>
+        <p class="lead">I am a college student building practical front-end skills through accessible, well-structured projects that are easy to use and maintain.</p>
+      </div>
+    </section>
+
+    <section class="section-padding" aria-labelledby="story-title">
+      <div class="container two-column-layout">
+        <article class="content-card">
+          <h2 id="story-title">My Story</h2>
+          <p>I enjoy learning how thoughtful design and solid structure can make digital experiences simpler for everyone. This portfolio demonstrates a clean workflow, semantic markup, and careful attention to accessibility.</p>
+          <p>My goal is to keep improving through internships, coursework, and personal projects that solve real problems with straightforward code.</p>
+        </article>
+        <article class="content-card">
+          <h2>Skills</h2>
+          <ul class="skill-list">
+            <li>HTML5 semantic structure</li>
+            <li>CSS3 responsive layouts</li>
+            <li>Accessibility fundamentals</li>
+            <li>Basic JavaScript interactions</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-padding" aria-labelledby="timeline-title">
+      <div class="container narrow">
+        <h2 id="timeline-title">Learning Highlights</h2>
+        <div class="timeline">
+          <article class="timeline-item">
+            <h3>Started with HTML and CSS</h3>
+            <p>Built simple personal pages and learned how layout, spacing, and typography affect usability.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Focused on Accessibility</h3>
+            <p>Practiced keyboard navigation, form labeling, contrast checks, and semantic content organization.</p>
+          </article>
+          <article class="timeline-item">
+            <h3>Building Real Projects</h3>
+            <p>Created multi-page websites that can be shared as part of a college internship portfolio.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Tamoghna Sai Teja. All rights reserved.</p>
+      <a href="contact.html">Let&apos;s connect</a>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
